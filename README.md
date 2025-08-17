@@ -1,0 +1,2 @@
+# Galeria-Cloudinary
+Galeria Online
